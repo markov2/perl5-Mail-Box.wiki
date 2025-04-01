@@ -5,7 +5,7 @@ This wiki is used to follow various MailBox developments.
 
 2025 MailBox mid-life upgrade, supported by [the NLnet Foundation](https://nlnet.nl) and [Simplelists.com](https://simplelists.com)
 
-  * Milestone 1: Verify implementation with current RFCs
+  * Milestone 1: Verify implementation with current RFCs; [[Progress|NLnet-M1-Progress]]
   * Milestone 2: Change Logging Infrastructure
   * Milestone 3: Code modernization
   * Milestone 4: Benchmarking
