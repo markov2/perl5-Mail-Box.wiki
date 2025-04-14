@@ -1,0 +1,9 @@
+This page lists ideas for future improvements
+
+# Will probably happen
+
+  * use MIME::Type::charset() for Mail::Message body construction and interpretation
+
+# Will probably not happen
+
+  * S/MIME integration: there exist module for this
