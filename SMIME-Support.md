@@ -14,6 +14,10 @@ There are many RFCs which specify additional compression and signing algorithms:
   * [RFC7114](https://www.rfc-editor.org/info/rfc7114): Creation of a Registry for smime-type Parameter Values (IANA)
   * [RFC7107](https://www.rfc-editor.org/info/rfc7107): Object Identifier Registry for the S/MIME Mail Security Working Group
   * [RFC6664](https://www.rfc-editor.org/info/rfc6664): S/MIME Capabilities for Public Key Definitions
+  * [RFC5754](https://www.rfc-editor.org/info/rfc5754): Using SHA2 Algorithms with Cryptographic Message Syntax
+  * [RFC5114](https://www.rfc-editor.org/info/rfc5114): Additional Diffie-Hellman Groups for Use with IETF Standards
+  * [RFC4490](https://www.rfc-editor.org/info/rfc4490): Using the GOST 28147-89, GOST R 34.11-94, GOST R 34.10-94, and GOST R 34.10-2001 Algorithms with Cryptographic Message Syntax (CMS)
+  * [RFC4262](https://www.rfc-editor.org/info/rfc4262): X.509 Certificate Extension for Secure/Multipurpose Internet Mail Extensions (S/MIME) Capabilities
 
 Other related RFCs:
   * [RFC9216](https://www.rfc-editor.org/info/rfc9216): S/MIME Example Keys and Certificates
