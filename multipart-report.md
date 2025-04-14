@@ -1,0 +1,1 @@
+It would be possible to create a simplification for the creation of <tt>multipart/report</tt> messages with a Mail::Message::Construct addition, but it will probably not give much gain: it is simple to create with generic multipart features, and reports are rarely seen (as far as I know)
