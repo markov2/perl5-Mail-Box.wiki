@@ -6,4 +6,5 @@ This page lists ideas for future improvements
 
 # Will probably not happen
 
-  * S/MIME integration: there exist module for this
+  * S/MIME integration: there exist module for this.
+  * RFC6522/RFC6533 [[multipart/report]]
