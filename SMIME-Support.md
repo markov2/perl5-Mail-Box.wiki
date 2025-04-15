@@ -26,3 +26,17 @@ Other related RFCs:
   * [RFC7508](https://www.rfc-editor.org/info/rfc7508): (Experimental) Securing Header Fields with S/MIME
   * [RFC7281](https://www.rfc-editor.org/info/rfc7281): Authentication-Results Registration for S/MIME Signature Verification
   * [RFC4134](https://www.rfc-editor.org/info/rfc4134): Examples of S/MIME Messages
+
+# Support in Perl
+
+The best way to implement S/MIME in MailBox would be to integrate an existing S/MIME implementation for Perl into the infra.  Or, to learn from these existing implementations.
+
+At the moment (April 2025) CPAN lists
+  * [Crypt::SMIME](https://metacpan.org/dist/Crypt-SMIME/view/SMIME.pod)
+  * [Crypt::Simple::SMIME](https://metacpan.org/pod/Crypt::Simple::SMIME)
+  * [Crypt::OpenSSL::SMIME](https://metacpan.org/pod/Crypt::OpenSSL::SMIME)
+  * [OpenCA::OpenSSL](https://metacpan.org/release/MADWOLF/OpenCA-OpenSSL-2.0.29/view/OpenSSL.pm) module OpenSSL::SMIME
+  * [Mail::Milter::Authentication::Handler::SMIME](https://metacpan.org/pod/Mail::Milter::Authentication::Handler::SMIME)
+  * [Crypt:SMimeEngine](https://metacpan.org/pod/Crypt::SMimeEngine)
+
+The Milter filter seems to demonstrate how to use Crypt::SMIME in read code.
