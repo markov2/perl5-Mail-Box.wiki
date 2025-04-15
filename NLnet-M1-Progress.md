@@ -1,4 +1,4 @@
-This is the result of [RFC-Editor Search](https://www.rfc-editor.org) for the keyword MIME, which produces 198 results (jan 2025).  The previous full RFC check (also supported by NLnet) took place in 2003, so older RFCs are not re-investigated.  Besides, so other crucial RFCs were selected by hand.
+This is the result of [RFC-Editor Search](https://www.rfc-editor.org) for the keyword MIME, which produces 198 results (jan 2025).  The previous full RFC check (also supported by NLnet) took place in 2003, so older RFCs are not re-investigated.  Besides, some other crucial RFCs were selected by hand.
 
 Special pages: [[SMIME Support]], [[multipart/multilingual]], [[multipart/report]], [[content negotiation]] RFC4141, [[disposition notification]] RFC8098
 <table>
