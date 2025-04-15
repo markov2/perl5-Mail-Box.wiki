@@ -8,3 +8,4 @@ This page lists ideas for future improvements
 
   * S/MIME integration: there exist module for this.
   * RFC6522/RFC6533 [[multipart/report]]
+  * RFC4141 [[Content Negotiation]]
