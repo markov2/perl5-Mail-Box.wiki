@@ -25,3 +25,4 @@ Other related RFCs:
   * [RFC7912](https://www.rfc-editor.org/info/rfc7912): Message Authorizing Email Header Field and Its Use for the Draft and Release Procedure (<tt>MMHS-Authorizing-Users</tt> header)
   * [RFC7508](https://www.rfc-editor.org/info/rfc7508): (Experimental) Securing Header Fields with S/MIME
   * [RFC7281](https://www.rfc-editor.org/info/rfc7281): Authentication-Results Registration for S/MIME Signature Verification
+  * [RFC4134](https://www.rfc-editor.org/info/rfc4134): Examples of S/MIME Messages
