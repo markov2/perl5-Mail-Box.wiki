@@ -1,5 +1,7 @@
 # Slowness in Net::SMTP
 
+https://github.com/markov2/perl5-Mail-Transport/issues/2
+
   * Mail::Message prints to IO::Lines, and then uses that as data source for datasend().  This is slow.  Switch to "open my $out" (which did not exist when Mail::Box was written) speeds datasend up.
   * Mail::Transport::SMTP is based on Net::SMTP, which is based on Net::Cmd.  It's implementation of 'datasend()' is too careful with the data it receives.
 
