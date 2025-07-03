@@ -7,7 +7,7 @@ This wiki is used to follow various MailBox developments.
 
   * Milestone 1: Verify implementation with current RFCs; [[Progress|NLnet-M1-Progress]]
   * Milestone 2: Change Logging Infrastructure
-  * Milestone 3: Code modernization
+  * Milestone 3: [[Code modernization|NLnet-M3-progress]]
   * Milestone 4: [[Benchmarking|NLnet-M4-progress]]
   * Milestone 5: Documentation Website
   * Milestone 6: Security Audit
