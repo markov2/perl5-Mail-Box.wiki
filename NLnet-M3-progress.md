@@ -1,0 +1,15 @@
+# Code modernization
+
+Actions taken within the NLnet supported MailBox mid-life upgrade, work-package code modernization. Most MailBox code was written between 1999 and 2005, with perl 5.8 (first stable unicode) as backwards compatibility base.  Many improvements have been made to Perl since, and some syntax got deprecated.
+
+The new minimum Perl version to run MailBox is 5.16 (released 2012)
+  * use no newer syntax than 5.16
+  * do not use syntax which is deprecated in 5.42 (2025)
+
+The following changes have/are being made:
+  * [[Generic code practice clean-up|M3-cleanup]]
+  * [[Update minimal Perl version in all modules|M3-minimal-perl]] (completed)
+  * [[Remove support for GLOB file-handles|M3-no-GLOB]] (completed)
+  * use of s///r
+  * use of // (defined or)
+  * use IO::Layers
