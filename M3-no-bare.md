@@ -1,6 +1,6 @@
-# Remove support for GLOB file-handles
+# Remove support for barefile-handles
 
-Since Perl 5.36.7, core Perl commands do not support GLOB file-handles anymore by default.  Backwards compatibility can only be restored via
+Since Perl 5.36.7, core Perl commands do not support bare file-handles anymore by default.  Backwards compatibility can only be restored via
 ```perl
 use feature 'bareword_filehandles';
 ```
@@ -16,6 +16,7 @@ Remove use and support for bareword filehandles (changes for 1, 3, and 4):
   * [[patch Mail-Box-IMAP4|https://github.com/markov2/perl5-Mail-Box-IMAP4/commit/985feff1c1483258c556b6639395c70616c12a1f]] (2)
   * [[patch Mail-Box|https://github.com/markov2/perl5-Mail-Box/commit/488ff976ec4b0c882e53c84239f2dcc7a636b28b]]
   * [[patch Mail-Message|https://github.com/markov2/perl5-Mail-Message/commit/6b1ceb46593796137258fcf9d44e9efe8f7fe9a4]]
+  * [[patch Mail-Message|https://github.com/markov2/perl5-Mail-Message/commit/4a31f72aa2b8ecf2f7bf1141e78b4175097980eb]] (2)
   * [[patch Mail-Transport|https://github.com/markov2/perl5-Mail-Transport/commit/9e651db564690df368803a177ee9103c6b1338bb]]
 
 Remove the use of bareword directory handles (changes for 2)
