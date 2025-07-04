@@ -6,4 +6,7 @@ Various natural reasons for benchmarking, for instance when a process takes too 
   * [[Slowness in Net::SMTP|M4-SMTP]]
   * [[Useless auto-detection of charset for binaries|M4-charset]]
   * [[Regexp optimization in charset detection|M4-charset-regex]]
-  * [[Always new object for EOL|M4-EOL]] 
+  * [[Always new object for EOL|M4-EOL]]
+
+The result of these changes were large: 59% performance gain!
+  * [[Calculation of performance gain|M4-andy-1]]
