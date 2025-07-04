@@ -46,5 +46,14 @@ The sending phase (10 emails of 18MB)
      old  = 58.08      - 15.06      = 43.02s
      gain = 1 - (new/old) = 59%  <----
 ```
+Result: throughput gain 144% (2.4x)
 
-Result: throughput gain 170% (2.7x)
+## Optimization 2025-07-04
+
+Using negative-look-behind to replace an optional [[in this patch|https://github.com/markov2/perl5-Mail-Transport/commit/e0578673877e4baf45105977f07327dc7aa3f5fa]] lets this process end at #9=27.56.  New calculation for the sending phase improvement:
+```
+     new  = 27.56 (#9) - 12.03 (#6) = 15.53s (1.8s/email)
+     old  = 58.08      - 15.06      = 43.02s
+     gain = 1 - (new/old) = 64%  <----
+```
+New result: throughput gain 177% (2.8x)
