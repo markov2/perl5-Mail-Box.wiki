@@ -44,16 +44,43 @@ The sending phase (10 emails of 18MB)
 ```
      new  = 30.77 (#9) - 13.18 (#6) = 17.59s (1.8s/email)
      old  = 58.08      - 15.06      = 43.02s
-     gain = 1 - (new/old) = 59%  <----
+     gain = 1 - (new/old) = 59%   elapse time <----
 ```
-Result: throughput gain 144% (2.4x)
+Result: throughput (elapse) gain 144% (2.4x)
+
+Taking into account that a large part of the elapse time is spend waiting for database, network and remote daemons, the resource use reduction is much, much higher.  Let's assume the wait is evenly spread over all parts of the program (it isn't, probably most during delivery).  It is only mildly affected some code changes.
+```
+     new wait percentage = 14.227 / 36.294 = 39% of elapse
+     old wait percentage = 13.802 / 63.842 = 22% of elapse
+```
+Trying to subtract wait from the elapse to come to computation time per email:
+```
+     new = 17.59 - 39% = 10.72s compute
+     old = 43.02 - 22% = 33.56s compute
+```
+Result: computation effort gain 213% (3,1x)
 
 ## Optimization 2025-07-04
 
-Using negative-look-behind to replace an optional [[in this patch|https://github.com/markov2/perl5-Mail-Transport/commit/e0578673877e4baf45105977f07327dc7aa3f5fa]] lets this process end at #9=27.56.  New calculation for the sending phase improvement:
+Using negative-look-behind to replace an optional [[in this patch|https://github.com/markov2/perl5-Mail-Transport/commit/e0578673877e4baf45105977f07327dc7aa3f5fa]] lets this process end at #9=27.56.
 ```
-     new  = 27.56 (#9) - 12.03 (#6) = 15.53s (1.8s/email)
+    real  32.751s
+    user  18.655s
+    sys    0.886s
+    wait  13.810s (real - user - sys)
+    wait percentage 13.810 / 32.751 = 42%
+```
+
+New calculation for the sending phase improvement:
+```
+     new  = 27.56 (#9) - 12.03 (#6) = 15.53s (1.6s/email)
      old  = 58.08      - 15.06      = 43.02s
-     gain = 1 - (new/old) = 64%  <----
+     gain = 1 - (new/old) = 64%  elapse time <----
 ```
-New result: throughput gain 177% (2.8x)
+New result: throughput (elapse) gain 177% (2.8x)
+
+```
+     new = 15.53 - 42% =  9.01s compute
+     old = 43.02 - 22% = 33.56s compute
+```
+New result: computation effort gain 273% (3.7x)
