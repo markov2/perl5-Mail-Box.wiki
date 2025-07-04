@@ -1,0 +1,50 @@
+# Performance gain 2025-07-04
+
+Simplelists (Andy) reported slow sending of huge mails (about 4s per email of 28MB)  Investigations let to the discovery of 4 problems.  After these changes, the following measurements were taken (exactly the same situation on the dedicated development server, only new Mail::Message and Mail::Transport modules).
+```
+  --- NEW CODE ---------------------------------- OLD CODE ----------------
+  #1 start                                      #1 start
+  #2 1.46316385269165 (compile ready)           #2 1.5429060459137
+  #3 1.54551887512207                           #3 1.65893197059631
+  #4 2.14026498794556                           #4 2.33393907546997
+  #4b 13.1575739383698                          #4b 15.0188858509064
+  #5 13.1780278682709                           #5 15.0381529331207
+  multipart/mixed: Large email (28192149 bytes) multipart/mixed: Large email (28192151 bytes)
+     multipart/alternative (19486 bytes)           multipart/alternative (19486 bytes)
+        text/plain (185 bytes)                        text/plain (185 bytes)
+        multipart/related (19093 bytes)               multipart/related (19093 bytes)
+           text/html (791 bytes)                         text/html (791 bytes)
+           image/png (18097 bytes)                       image/png (18097 bytes)
+     image/jpeg (9793254 bytes)                    image/jpeg (9793255 bytes)
+     image/jpeg (9478474 bytes)                    image/jpeg (9478475 bytes)
+     image/jpeg (8894982 bytes)                    image/jpeg (8894982 bytes)
+  #6 13.1810669898987                           #6 15.0631840229034
+      <------------- here the 10 emails are sent ------------->
+  #9 30.7746469974518                           #9 58.0839869976044
+```
+Output of bash <tt>time</tt>
+```
+  real 36.294s                                 real 63.842s
+  user 20.314s                                 user 47.123s
+  sys   1.703s                                 sys   2.917s
+  wait 14.277s (real - user - sys)             wait 13.802s
+```
+The calculated "wait" says: waiting for external programs and network.  This time,
+let it be spread equally over all components of the script, not only
+the sending phase.
+
+So... The preparation phase (upto #6) got a bit faster:
+```
+     new  = 13.18 (#6) - 1.46 (#2) = 11.72s
+     old  = 15.06      - 1.54      = 13.52s
+     gain = 1 - (new/old) = 11%  <----
+```
+
+The sending phase (10 emails of 18MB)
+```
+     new  = 30.77 (#9) - 13.18 (#6) = 17.59s (1.8s/email)
+     old  = 58.08      - 15.06      = 43.02s
+     gain = 1 - (new/old) = 59%  <----
+```
+
+Result: throughput gain 170% (2.7x)
