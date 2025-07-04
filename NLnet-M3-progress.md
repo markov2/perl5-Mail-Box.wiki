@@ -9,7 +9,7 @@ The new minimum Perl version to run MailBox is 5.16 (released 2012)
 The following changes have/are being made:
   * [[Generic code practice clean-up|M3-cleanup]]
   * [[Update minimal Perl version in all modules|M3-minimal-perl]] (completed)
-  * [[Remove support for GLOB file-handles|M3-no-GLOB]] (completed)
-  * use of s///r
+  * [[Remove support for bare file-handles|M3-no-bare]] (completed)
+  * [[use of s///r|M3-sub-r]] (completed)
   * use of // (defined or)
   * use IO::Layers
