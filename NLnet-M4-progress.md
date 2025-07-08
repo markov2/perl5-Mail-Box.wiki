@@ -1,6 +1,6 @@
 # Benchmarking
 
-## 2025-06 Andy
+## 2025-06 Simplelists big mails
 
 Various natural reasons for benchmarking, for instance when a process takes too long.  In this case, sending messages of 28MB took more than 4 seconds.  These investigations as result:
   * [[Slowness in Net::SMTP|M4-SMTP]]
@@ -10,3 +10,6 @@ Various natural reasons for benchmarking, for instance when a process takes too 
 
 The result of these changes were large: 59% performance gain!
   * [[Calculation of performance gain|M4-andy-1]]
+
+## 2025-07 Mail::Box::FastScalar
+  * [[Benchmark best alternative|M4-fast-scalar]]
