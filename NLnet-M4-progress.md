@@ -8,7 +8,7 @@ Various natural reasons for benchmarking, for instance when a process takes too 
   * [[Regexp optimization in charset detection|M4-charset-regex]]
   * [[Always new object for EOL|M4-EOL]]
 
-The result of these changes were large: 59% performance gain!
+The result of these changes were large: **3.7x performance gain!**
   * [[Calculation of performance gain|M4-andy-1]]
 
 ## 2025-07 Mail::Box::FastScalar
