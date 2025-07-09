@@ -13,3 +13,4 @@ The result of these changes were large: **3.7x performance gain!**
 
 ## 2025-07 Mail::Box::FastScalar
   * [[Benchmark best alternative|M4-fast-scalar]]
+  * [[Specific in-memory parser|M4-parse-lines]]
