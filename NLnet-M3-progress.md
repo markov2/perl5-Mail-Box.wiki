@@ -11,5 +11,5 @@ The following changes have/are being made:
   * [[Update minimal Perl version in all modules|M3-minimal-perl]] (completed)
   * [[Remove support for bare file-handles|M3-no-bare]] (completed)
   * [[use of s///r|M3-sub-r]] (completed)
-  * use of // (defined or)
+  * [[use of // (defined or)|M3-dor]]
   * use IO::Layers
