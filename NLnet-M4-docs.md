@@ -1,0 +1,30 @@
+# Documentation website
+
+## OODoc
+
+All MARKOV's Perl modules are released and documented using OODoc.  About one man-month was spend to modernize the production process. The whole configuration system and central script `oodist` has been restructured/
+
+GitHUB reports the following size of changes from OODoc v2.01 upto v3.01:
+```
+ 88 files changed, 4573 insertions(+), 2582 deletions(-)
+```
+
+To demonstrate the usefulness of the release tool, this is the size of the sources to be created: (output of `linecount-perl`)
+```
+files: 35
+total: 11558         lines in release
+documentation: 4657  lines of POD
+code: 4881           lines of Perl code
+comment: 327
+blank: 2915
+```
+And this is the size of the release:
+```
+files: 62
+total: 17725
+documentation: 10414
+code: 5010
+comment: 505
+blank: 6160
+```
+Especially the documentation is inflated, because of the automatic inheritance additions.
