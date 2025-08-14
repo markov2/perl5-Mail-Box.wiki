@@ -9,7 +9,7 @@ This wiki is used to follow various MailBox developments.
   * Milestone 2: Change Logging Infrastructure
   * Milestone 3: [[Code modernization|NLnet-M3-progress]]
   * Milestone 4: [[Benchmarking|NLnet-M4-progress]]
-  * Milestone 5: Documentation Website
+  * Milestone 5: [[Documentation Website|NLnet-M4-docs]]
   * Milestone 6: Security Audit
 
 [[TODO]]
