@@ -15,7 +15,7 @@ Mail::Box::FastScalar read lines in 4.356s, 8597500 lines
 ```
 The own implementation (which is a full file file compatible wrapper: reading, writing, seeks, etc) is 13.5x faster.
 
-### Experiment with split
+## Experiment with split
 
 FastScalar keeps the input as single scalar and then uses index() for find line endings.  The lines are extracted with substr().  Can we speed this up with a split() on the input instead.  Besides: we do no need a real (expensively tied) file-handle in MailBox, only an object which provides the same methods.
 
