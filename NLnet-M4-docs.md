@@ -2,9 +2,9 @@
 
 ## OODoc
 
-All MARKOV's Perl modules are released and documented using OODoc.  About one man-month was spend to modernize the production process. The whole configuration system and central script `oodist` has been restructured/
+All MARKOV's Perl modules are released and documented using OODoc.  About one man-month was spend to modernize the production process. The whole configuration system and central script `oodist` has been restructured.
 
-GitHUB reports the following size of changes from OODoc v2.01 upto v3.01:
+Git reports the following size of changes from OODoc v2.01 upto v3.02:
 ```
  88 files changed, 4573 insertions(+), 2582 deletions(-)
 ```
@@ -27,4 +27,4 @@ code: 5010
 comment: 505
 blank: 6160
 ```
-Especially the documentation is inflated, because of the automatic inheritance additions.
+Especially the documentation is inflated, because of the automatic inheritance additions.  The added texts are useful for the library user, but would require tedious manual documentation replication when not supported by OODoc.
