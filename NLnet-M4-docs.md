@@ -28,3 +28,11 @@ comment: 505
 blank: 6160
 ```
 Especially the documentation is inflated, because of the automatic inheritance additions.  The added texts are useful for the library user, but would require tedious manual documentation replication when not supported by OODoc.
+
+Where the docs are inflated, the pm files are stripped from the docs, so much smaller.  Code comments stay in, user docs get out.  Using `wc`
+```
+# lines   bytes       (25 files)
+  10278   275802      total development pm-files size
+   6095   151690      total installed pm-file size
+#  -40%     -45%      reduced size
+```
