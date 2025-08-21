@@ -18,16 +18,18 @@ Separate messages in-memory 3.011  11.496s     0.007s
 Separate msgs in-mem 3.012 to be   11.088s     0.010s   3.7% faster
 Separate msgs in-mem 3.012 ref str 11.192s     0.008s   2.7% faster
 ```
-In this (old) case, the in-memory messages are parsed via the pseudo-file interface offered by Mail::Box::FastScalar.
+In this (old) case, the in-memory messages are parsed via the pseudo-file interface offered by Mail::Box::FastScalar.  This object simulates a scalar to be a file, and therefore it is slower than a real file.
 
-Not included in the last three numbers is the 0.488 seconds to read the mailbox file, and split it in separate messages.
+Not included in the last three numbers is the 0.3 - 0.5 seconds to read the mailbox file, and split it in separate messages.
 
 ## Introduction of Mail::Box::Parser::Lines
-With the new parser:
+
+With the new parser, which does reimplement message parsing without the file interfaces, we get
 ```
-::Lines with str                    5.859s     0.007s   49% faster
-::Lines with ref str                5.868s     0.000s   49% faster
+::Lines with str                    5.859s     0.007s   49% faster (2x)
+::Lines with ref str                5.868s     0.000s   49% faster (2x)
 ```
+Concluding: the file-handle simulation was simple but expensive.
 
 ## Conclusion
 This new implementation is useful!
