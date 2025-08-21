@@ -14,3 +14,7 @@ The following changes have/are being made:
   * [[use of //, the defined-or|M3-dor]] (completed)
   * optimize regular expressions
   * use IO::Layers
+
+## oorestyle
+
+An additional step in the code clean-up has been automated in [[oorestyle|https://github.com/markov2/perl5-OODoc/blob/master/bin/oorestyle]] (ongoing effort).  At the moment, it automates about 40 changes/warnings for suggested improvements.
