@@ -1,5 +1,21 @@
 # Documentation website
 
+This project triggered major generic changes, which will improve the output of all of the manuals produced with [OODoc framework](https://metacpan.org/dist/OODoc), which are at least [all MARKOV's modules listed on CPAN](https://metacpan.org/author/MARKOV) and [Open Console](https://github.com/Skrodon/); MailBox is not his only large project.
+
+Documentation has improved in many ways:
+1. the MailBox documentation has been reread/reworked on many places, to remove legacy constructs and outdated information.
+2. the OODoc syntax has improved: less work for manual authors, better consistency checks
+3. the whole release process of Perl modules, which does manual page generation, has been changed.  OODoc (especially its command
+`oodist`) plays an important role in this.  Compare an example of the [old module release configuration](https://github.com/markov2/perl5-Mail-Message/blob/v3.013/Makefile.PL) with the [new configuration](https://github.com/markov2/perl5-Mail-Message/blob/master/Makefile.PL)
+4. the documentation tree (all texts extracted from the code) can now be exported as such (as a JSON structure) [structure](https://metacpan.org/pod/OODoc::Export#the-Tree)
+5. a brand new client-side implementation of documentation was built on the new export tree. It can be found [on github](https://github.com/TuT597/Perl-Docs)
+
+Compare the various transformations of the written documentation.  Example `$msg->clone`
+* [example source](https://github.com/markov2/perl5-Mail-Message/blob/v4.01/lib/Mail/Message.pm#L175)
+* the HTML version of the POD (Perl's simple documentation system) as [produced by metacpan](https://metacpan.org/pod/Mail::Message#Constructors)
+* the HTML produced by the [old OODoc templates](https://perl.overmeer.net/mailbox/html/Mail_Message/); click on "methods grouped" on the right, click on "Constructors/clone".
+* the HTML produced by the [new OODoc client](https://perl.overmeer.net/mail-box/html4/); scroll+click to Mail::Message on the left, then "clone" on the right (work in progress)
+
 ## OODoc
 
 All MARKOV's Perl modules are released and documented using OODoc.  About one man-month was spend to modernize the production process. The whole configuration system and central script `oodist` has been restructured.
